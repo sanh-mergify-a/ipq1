@@ -9,7 +9,6 @@ merge_protections:
       - "#approved-reviews-by >= 1"
 
 merge_queue:
-  mode: serial
   max_parallel_checks: 1
 
 queue_rules:
